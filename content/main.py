@@ -6,7 +6,7 @@ _CANON = BASE_URL.rstrip("/") + HOME
 _IMG = BASE_URL.rstrip("/") + "/assets/og-image.png"
 
 # 네이버 서치어드바이저 사이트 소유확인 (메인 페이지에만 출력)
-_NAVER = '<meta name="naver-site-verification" content="2d06fb2971bb6138859ad4c67916bdf776b3df70" />\n'
+_NAVER = '<meta name="naver-site-verification" content="c6ee1e32045ab90e4e73ea91eb61156668c2caa1" />\n'
 
 _JSONLD = f"""<script type="application/ld+json">
 {{

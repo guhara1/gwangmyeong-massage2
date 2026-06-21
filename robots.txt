@@ -13,5 +13,5 @@ Allow: /
 User-agent: Daumoa
 Allow: /
 
-Sitemap: https://gwangmyeong-massage1.pages.dev/sitemap.xml
-Sitemap: https://gwangmyeong-massage1.pages.dev/rss.xml
+Sitemap: https://gwangmyeong-massage2.pages.dev/sitemap.xml
+Sitemap: https://gwangmyeong-massage2.pages.dev/rss.xml

@@ -1,6 +1,6 @@
 # 사이트 공통 설정
 # 배포 도메인 확정 후 BASE_URL 을 실제 도메인으로 변경하세요.
-BASE_URL = "https://gwangmyeong-massage1.pages.dev"
+BASE_URL = "https://gwangmyeong-massage2.pages.dev"
 
 BRAND = "바로GO"
 BRAND_MARK = "바로"
