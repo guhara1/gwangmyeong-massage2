@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+# 색인 도구 인증정보
+service-account*.json
+*credentials*.json

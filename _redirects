@@ -1,0 +1,4 @@
+# Cloudflare Pages 리라이트 규칙
+# 네이버 소유확인 HTML 파일은 .html 자동 리다이렉트(308) 때문에 검증 봇이
+# 읽지 못하므로, 해당 경로만 리다이렉트 없이 200으로 직접 응답하게 한다.
+/naver1407b7d583be8782a3b92f639faf5b6e.html  /naver1407b7d583be8782a3b92f639faf5b6e  200
